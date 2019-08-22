@@ -38,3 +38,6 @@
 ### pg_cheat_funcs
 * Update pg_cheat_funcs so that it can work with newest version of PostgreSQL
 * Drop the support for pg_promote() and pg_lsn's min()/max() when using pg_cheat_funcs with newer PostgreSQL
+
+### Test & Play
+* How is sequence handled in the standby server?
