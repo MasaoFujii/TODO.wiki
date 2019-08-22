@@ -34,3 +34,7 @@
 
 ### pg_bigm & ludia_funcs
 * Update pg_bigm and ludia_funcs so that they can work with newest version of PostgreSQL
+
+### pg_cheat_funcs
+* Update pg_cheat_funcs so that it can work with newest version of PostgreSQL
+* Drop the support for pg_promote() and pg_lsn's min()/max() when using pg_cheat_funcs with newer PostgreSQL
