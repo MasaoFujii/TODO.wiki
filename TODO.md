@@ -41,3 +41,4 @@
 
 ### Test & Play
 * How is sequence handled in the standby server?
+* Benchmark and compare the performance of make/make check, etc for PostgreSQL in old and new macbook
