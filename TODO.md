@@ -28,3 +28,6 @@
 
 ### Security & Audit
 * Per-table audit
+
+### pg_bigm & ludia_funcs
+* Update pg_bigm and ludia_funcs so that they can work with newest version of PostgreSQL
