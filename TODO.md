@@ -1,12 +1,13 @@
+### SQL
+* Add SYNC option into COPY command so that it can fsync the copied file
+
 ### Replication & Recovery
 * Reduce the number of WAL flush in standby
-* Merge recovery.conf into postgresql.conf
 * pg_xlog_replay_resume_until()
 * Parallel recovery
 
 ### Performance
 * Alleviate ACCESS EXCLUSIVE lock related to NOTIFY
-* Improve performance of one TX with many updates
 
 ### Monitoring
 * pg_stat_walwriter
@@ -19,7 +20,7 @@
 * pg_dumpall --encoding
 
 ### Maintenance
-* REINDEX CONCURRENTLY
+* Detach & Attach
 
 ### Miscellaneous
 * Allow us to specify "million" and "billion" as the unit in GUC setting value
