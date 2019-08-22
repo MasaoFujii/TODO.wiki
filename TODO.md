@@ -29,5 +29,8 @@
 ### Security & Audit
 * Per-table audit
 
+### Documentation
+* The doc says WAL files start at 000000010000000000000000. But they seem to really start at 000000010000000000000001. 
+
 ### pg_bigm & ludia_funcs
 * Update pg_bigm and ludia_funcs so that they can work with newest version of PostgreSQL
