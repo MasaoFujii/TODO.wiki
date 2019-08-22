@@ -25,6 +25,7 @@
 ### Miscellaneous
 * Allow us to specify "million" and "billion" as the unit in GUC setting value
   * Or something like "1,000,000" should be allowed as the setting value
+* When there are many backends waiting for one lock and they frequently repeat waking up and sleeping in very short period, users may think that they are waiting for the lock very long time. But log_lock_waits cannot detect that case.
 
 ### Security & Audit
 * Per-table audit
