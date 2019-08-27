@@ -18,6 +18,7 @@
 * [Parallel pg_dump on standby](http://www.postgresql.org/message-id/CAHGQGwEtJCeHUB6KzaiJ6ndvx6EFsidTGnuLwJ1itwVH0EJTOA@mail.gmail.com)
 * Allow users to specify the schema to restore to in pg_dump or pg_restore
 * pg_dumpall --encoding
+* When no dump file is specified, pg_restore -L will suspend
 
 ### Maintenance
 * Detach & Attach
