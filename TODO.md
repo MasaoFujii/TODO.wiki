@@ -17,7 +17,6 @@
 * Incremental backup in pg_basebackup
 * [Parallel pg_dump on standby](http://www.postgresql.org/message-id/CAHGQGwEtJCeHUB6KzaiJ6ndvx6EFsidTGnuLwJ1itwVH0EJTOA@mail.gmail.com)
 * Allow users to specify the schema to restore to in pg_dump or pg_restore
-* pg_dumpall --encoding
 
 ### Maintenance
 * Detach & Attach
@@ -48,6 +47,8 @@
 ### Test & Play
 
 ### Done
+* pg_dumpall --encoding
+  * This feature was commit at 84be67181a
 * When no dump file is specified, pg_restore will suspend
   * pg_restore waits for data to arrive from stdin if no dump file is specified, in v11 or before. So I observed the suspending of pg_restore. This behavior was changed at the commit 413ccaa74d
 * How is sequence handled in the standby server?
