@@ -22,6 +22,10 @@
 
 ### Maintenance
 * Detach & Attach
+* Parallel REINDX for btree
+  * Parallel CREATE INDEX for btree has been already supported
+* Parallel CREATE INDEX for GIN index
+* REINDEX CONCURRENTLY for GIN index
 
 ### Miscellaneous
 * Allow us to specify "million" and "billion" as the unit in GUC setting value
