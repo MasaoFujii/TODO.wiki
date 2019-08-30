@@ -48,8 +48,8 @@
 
 ### Test & Play
 * How is sequence handled in the standby server?
-* Compile PostgreSQL with --with-llvm option
 
 ### Done
+* Compile PostgreSQL with --with-llvm option
 * Benchmark and compare the performance of make/make check, etc for PostgreSQL in old and new macbook
   * https://qiita.com/fujii_masao/items/af38d85b593e5c1fcded
