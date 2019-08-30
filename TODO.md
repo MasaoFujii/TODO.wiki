@@ -47,9 +47,10 @@
 * Drop the support for pg_promote() and pg_lsn's min()/max() when using pg_cheat_funcs with newer PostgreSQL
 
 ### Test & Play
-* How is sequence handled in the standby server?
 
 ### Done
+* How is sequence handled in the standby server?
+  * "SELECT * FROM sequence" returns the last value that was replayed by WAL record
 * Compile PostgreSQL with --with-llvm option
 * Benchmark and compare the performance of make/make check, etc for PostgreSQL in old and new macbook
   * https://qiita.com/fujii_masao/items/af38d85b593e5c1fcded
