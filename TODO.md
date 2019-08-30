@@ -18,7 +18,6 @@
 * [Parallel pg_dump on standby](http://www.postgresql.org/message-id/CAHGQGwEtJCeHUB6KzaiJ6ndvx6EFsidTGnuLwJ1itwVH0EJTOA@mail.gmail.com)
 * Allow users to specify the schema to restore to in pg_dump or pg_restore
 * pg_dumpall --encoding
-* When no dump file is specified, pg_restore -L will suspend
 
 ### Maintenance
 * Detach & Attach
@@ -49,6 +48,8 @@
 ### Test & Play
 
 ### Done
+* When no dump file is specified, pg_restore will suspend
+  * pg_restore waits for data to arrive from stdin if no dump file is specified, in v11 or before. So I observed the suspending of pg_restore. This behavior was changed at the commit 413ccaa74d
 * How is sequence handled in the standby server?
   * "SELECT * FROM sequence" returns the last value that was replayed by WAL record
 * Compile PostgreSQL with --with-llvm option
