@@ -16,6 +16,7 @@
 * Expose the time to request lock in pg_locks
 * Monitor how much each backend consumes its own local memory, i.e., memory context.
 * Monitor the number of parallel workers that were used by CREATE INDEX (i.e., parallel index build)
+  * pg_stat_activity, trace_sort, ... other?
 
 ### Client
 * Incremental backup in pg_basebackup
