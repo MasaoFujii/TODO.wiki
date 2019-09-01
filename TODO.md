@@ -26,6 +26,8 @@
 * Detach & Attach
 * Parallel CREATE INDEX for GIN index
 * REINDEX CONCURRENTLY for GIN index
+* Parallel VACUUM FULL
+  * VACUUM FULL already supported parallel index build, but not for heap yet
 
 ### Miscellaneous
 * Allow us to specify "million" and "billion" as the unit in GUC setting value
