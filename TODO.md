@@ -24,8 +24,6 @@
 
 ### Maintenance
 * Detach & Attach
-* Parallel REINDX for btree
-  * Parallel CREATE INDEX for btree has been already supported
 * Parallel CREATE INDEX for GIN index
 * REINDEX CONCURRENTLY for GIN index
 
@@ -51,6 +49,9 @@
 ### Test & Play
 
 ### Done
+* Parallel REINDX for btree
+  * Parallel CREATE INDEX for btree has been already supported
+  * Confirmed that not only CREATE INDEX but also REINDEX, CLUSTER and VACUUM FULL can build an index in parallel
 * pg_stat_progress_create_index should monitor the progress of index rebuild by CLUSTER or VACUUM FULL?
   * Yes
 * [Parallel pg_dump on standby](http://www.postgresql.org/message-id/CAHGQGwEtJCeHUB6KzaiJ6ndvx6EFsidTGnuLwJ1itwVH0EJTOA@mail.gmail.com)
