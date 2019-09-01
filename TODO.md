@@ -16,7 +16,6 @@
 * Expose the time to request lock in pg_locks
 * Monitor how much each backend consumes its own local memory, i.e., memory context.
 * Monitor the number of parallel workers that were used by CREATE INDEX (i.e., parallel index build)
-* pg_stat_progress_create_index should monitor the progress of index rebuild by CLUSTER or VACUUM FULL?
 
 ### Client
 * Incremental backup in pg_basebackup
@@ -51,6 +50,8 @@
 ### Test & Play
 
 ### Done
+* pg_stat_progress_create_index should monitor the progress of index rebuild by CLUSTER or VACUUM FULL?
+  * Yes
 * [Parallel pg_dump on standby](http://www.postgresql.org/message-id/CAHGQGwEtJCeHUB6KzaiJ6ndvx6EFsidTGnuLwJ1itwVH0EJTOA@mail.gmail.com)
 * pg_dumpall --encoding
   * This feature was commit at 84be67181a
