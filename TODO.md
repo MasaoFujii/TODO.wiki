@@ -5,6 +5,8 @@
 * Reduce the number of WAL flush in standby
 * pg_xlog_replay_resume_until()
 * Parallel recovery
+* Specify which standby server the primary sends WAL first
+  * IOW, the primary sends WAL to non-prefered standby after the replay arrives from the prefered standby
 
 ### Performance
 * Alleviate ACCESS EXCLUSIVE lock related to NOTIFY
