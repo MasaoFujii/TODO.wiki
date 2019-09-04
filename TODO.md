@@ -1,3 +1,6 @@
+### Bug
+* If postmaster dies while pg_promote() is waiting for the promotion to finish, pg_promote() should bail out of that wait-loop immediately. But currently it does not...
+
 ### SQL
 * Add SYNC option into COPY command so that it can fsync the copied file
 
