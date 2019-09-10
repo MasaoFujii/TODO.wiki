@@ -22,6 +22,7 @@
 * Monitor how much each backend consumes its own local memory, i.e., memory context.
 * Monitor the number of parallel workers that were used by CREATE INDEX (i.e., parallel index build)
   * pg_stat_activity, trace_sort, ... other?
+* Monitor the transaction rollback caused by unexpected termination of connection from client
 
 ### Client
 * Incremental backup in pg_basebackup
@@ -54,6 +55,8 @@
 * Drop the support for pg_promote() and pg_lsn's min()/max() when using pg_cheat_funcs with newer PostgreSQL
 
 ### Test & Play
+* Check whether pg_repack can rebuild indexes in parallel and can be reported in pg_stat_progress_create_index
+  * If pg_repack just uses PostgreSQL's internal functions to build indexes, the above may be possible
 
 ### Done
 * Parallel REINDX for btree
