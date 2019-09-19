@@ -58,6 +58,11 @@
 * Check whether pg_repack can rebuild indexes in parallel and can be reported in pg_stat_progress_create_index
   * If pg_repack just uses PostgreSQL's internal functions to build indexes, the above may be possible
 
+### Talk
+* list of commands, functions, etc that only superusers are allowed to do
+* TRUNCATE command and related things, e.g., full scan of shared buffers, in-place truncate
+* REINDEX CONCURRENTLY, parallel REINDEX, pg_stat_progress_create_index
+
 ### Done
 * Parallel REINDX for btree
   * Parallel CREATE INDEX for btree has been already supported
