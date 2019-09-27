@@ -27,6 +27,7 @@
 ### Client
 * Incremental backup in pg_basebackup
 * Allow users to specify the schema to restore to in pg_dump or pg_restore
+* Add support for -j option in pgbench -i, i.e., make pgbench -i generate data in parallel to shorten the initialization time
 
 ### Maintenance
 * Detach & Attach
