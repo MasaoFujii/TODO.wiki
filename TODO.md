@@ -41,6 +41,7 @@
   * Or something like "1,000,000" should be allowed as the setting value
 * When there are many backends waiting for one lock and they frequently repeat waking up and sleeping in very short period, users may think that they are waiting for the lock very long time. But log_lock_waits cannot detect that case.
 * Investigate why ```make -j 12 or 16 -s check-world``` suspended and fix
+* The developer option like ignore_invalid_page_references would be useful? There may be the case where we want to ignore PANIC error "WAL contains references to invalid pages" and forcibly finish the recovery.
 
 ### Security & Audit
 * Per-table audit
@@ -54,6 +55,9 @@
 ### pg_cheat_funcs
 * Update pg_cheat_funcs so that it can work with newest version of PostgreSQL
 * Drop the support for pg_promote() and pg_lsn's min()/max() when using pg_cheat_funcs with newer PostgreSQL
+
+### Benchmark
+* Benchmark how much CPU overhead a declative partitioning in v12 causes on simple query. That is, query accessing via parent table vs. query accessing to child table directly.
 
 ### Test & Play
 * Check whether pg_repack can rebuild indexes in parallel and can be reported in pg_stat_progress_create_index
