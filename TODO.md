@@ -1,5 +1,4 @@
 ### Bug
-* If postmaster dies while pg_promote() is waiting for the promotion to finish, pg_promote() should bail out of that wait-loop immediately. But currently it does not...
 
 ### SQL
 * Add SYNC option into COPY command so that it can fsync the copied file
@@ -69,6 +68,7 @@
 * REINDEX CONCURRENTLY, parallel REINDEX, pg_stat_progress_create_index
 
 ### Done
+* If postmaster dies while pg_promote() is waiting for the promotion to finish, pg_promote() should bail out of that wait-loop immediately. But currently it does not...
 * Parallel REINDX for btree
   * Parallel CREATE INDEX for btree has been already supported
   * Confirmed that not only CREATE INDEX but also REINDEX, CLUSTER and VACUUM FULL can build an index in parallel
