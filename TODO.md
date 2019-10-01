@@ -21,7 +21,6 @@
 * Monitor how much each backend consumes its own local memory, i.e., memory context.
 * Monitor the number of parallel workers that were used by CREATE INDEX (i.e., parallel index build)
   * pg_stat_activity, trace_sort, ... other?
-* Monitor the transaction rollback caused by unexpected termination of connection from client
 
 ### Client
 * Incremental backup in pg_basebackup
@@ -68,6 +67,7 @@
 * REINDEX CONCURRENTLY, parallel REINDEX, pg_stat_progress_create_index
 
 ### Done
+* Monitor the transaction rollback caused by unexpected termination of connection from client
 * If postmaster dies while pg_promote() is waiting for the promotion to finish, pg_promote() should bail out of that wait-loop immediately. But currently it does not...
 * Parallel REINDX for btree
   * Parallel CREATE INDEX for btree has been already supported
