@@ -9,6 +9,7 @@
 * Parallel recovery
 * Specify which standby server the primary sends WAL first
   * IOW, the primary sends WAL to non-prefered standby after the replay arrives from the prefered standby
+* hot_standby_feedback doesn't handle CONFLICT_BUFFERPIN?
 
 ### Performance
 * Alleviate ACCESS EXCLUSIVE lock related to NOTIFY
