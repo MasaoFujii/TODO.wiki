@@ -66,6 +66,9 @@
 * TRUNCATE command and related things, e.g., full scan of shared buffers, in-place truncate
 * REINDEX CONCURRENTLY, parallel REINDEX, pg_stat_progress_create_index
 
+### Quiz
+* SHOW log_min_duration_statement returns 0 when setting it to 0.5. But 2 is returned when 1.5 is set. The cause of this is that rint() is used to convert a floating point to integer.
+
 ### Done
 * Monitor the transaction rollback caused by unexpected termination of connection from client
 * If postmaster dies while pg_promote() is waiting for the promotion to finish, pg_promote() should bail out of that wait-loop immediately. But currently it does not...
