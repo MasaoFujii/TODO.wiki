@@ -2,6 +2,7 @@
 
 ### SQL
 * Add SYNC option into COPY command so that it can fsync the copied file
+* Even if users don't have privilege to access to the child table, users can access to it by issuing the query on its parent table. That is, query on parent table ignores the privileges on child tables.
 
 ### Replication & Recovery
 * Reduce the number of WAL flush in standby
