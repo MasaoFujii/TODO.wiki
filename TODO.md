@@ -32,7 +32,6 @@
 ### Maintenance
 * Detach & Attach
 * Parallel CREATE INDEX for GIN index
-* REINDEX CONCURRENTLY for GIN index
 * Parallel VACUUM FULL
   * VACUUM FULL already supported parallel index build, but not for heap yet
 
@@ -72,6 +71,8 @@
 * SHOW log_min_duration_statement returns 0 when setting it to 0.5. But 2 is returned when 1.5 is set. The cause of this is that rint() is used to convert a floating point to integer.
 
 ### Done
+* REINDEX CONCURRENTLY for GIN index
+  * Confirmed that REINDEX CONCURRENTLY works for GIN index
 * Monitor the transaction rollback caused by unexpected termination of connection from client
 * If postmaster dies while pg_promote() is waiting for the promotion to finish, pg_promote() should bail out of that wait-loop immediately. But currently it does not...
 * Parallel REINDX for btree
