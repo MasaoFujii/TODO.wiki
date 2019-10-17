@@ -16,6 +16,7 @@
 * Alleviate ACCESS EXCLUSIVE lock related to NOTIFY
 * Reduce the number of full scan of shared buffers
   * Fixed this issue partially for TRUNCATE, but it still has the similar issue and DROP DATABASE has, too.
+* KEEP buffer
 
 ### Monitoring
 * pg_stat_walwriter
