@@ -44,6 +44,7 @@
 * When there are many backends waiting for one lock and they frequently repeat waking up and sleeping in very short period, users may think that they are waiting for the lock very long time. But log_lock_waits cannot detect that case.
 * Investigate why ```make -j 12 or 16 -s check-world``` suspended and fix
 * The developer option like ignore_invalid_page_references would be useful? There may be the case where we want to ignore PANIC error "WAL contains references to invalid pages" and forcibly finish the recovery.
+* regression test to make sure that correct command tag is returned
 
 ### Security & Audit
 * Per-table audit
