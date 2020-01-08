@@ -26,6 +26,7 @@
 * Monitor how much each backend consumes its own local memory, i.e., memory context.
 * Monitor the number of parallel workers that were used by CREATE INDEX (i.e., parallel index build)
   * pg_stat_activity, trace_sort, ... other?
+* Add wait event for pg_stop_backup() waiting for WAL archive. Also add the wait event for call of restore_command in the startup process.
 
 ### Client
 * Incremental backup in pg_basebackup
