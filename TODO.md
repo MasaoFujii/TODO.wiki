@@ -1,8 +1,6 @@
 ### Bug
 
 ### SQL
-* Add SYNC option into COPY command so that it can fsync the copied file
-* Even if users don't have privilege to access to the child table, users can access to it by issuing the query on its parent table. That is, query on parent table ignores the privileges on child tables.
 
 ### Replication & Recovery
 * Reduce the number of WAL flush in standby
@@ -46,7 +44,6 @@
   * Or something like "1,000,000" should be allowed as the setting value
 * When there are many backends waiting for one lock and they frequently repeat waking up and sleeping in very short period, users may think that they are waiting for the lock very long time. But log_lock_waits cannot detect that case.
 * Investigate why ```make -j 12 or 16 -s check-world``` suspended and fix
-* The developer option like ignore_invalid_page_references would be useful? There may be the case where we want to ignore PANIC error "WAL contains references to invalid pages" and forcibly finish the recovery.
 * regression test to make sure that correct command tag is returned
 
 ### Security & Audit
@@ -78,6 +75,9 @@
 * SHOW log_min_duration_statement returns 0 when setting it to 0.5. But 2 is returned when 1.5 is set. The cause of this is that rint() is used to convert a floating point to integer.
 
 ### Done
+* The developer option like ignore_invalid_page_references would be useful? There may be the case where we want to ignore PANIC error "WAL contains references to invalid pages" and forcibly finish the recovery.
+* Add SYNC option into COPY command so that it can fsync the copied file
+* Even if users don't have privilege to access to the child table, users can access to it by issuing the query on its parent table. That is, query on parent table ignores the privileges on child tables.
 * REINDEX CONCURRENTLY for GIN index
   * Confirmed that REINDEX CONCURRENTLY works for GIN index
 * Monitor the transaction rollback caused by unexpected termination of connection from client
