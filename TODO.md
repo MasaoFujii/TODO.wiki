@@ -46,6 +46,7 @@
 * Investigate why ```make -j 12 or 16 -s check-world``` suspended and fix
 * regression test to make sure that correct command tag is returned
 * Make the result scale of a numeric division configurable
+* pg_lsn + numeric
 
 ### Security & Audit
 * Per-table audit
