@@ -45,6 +45,7 @@
 * When there are many backends waiting for one lock and they frequently repeat waking up and sleeping in very short period, users may think that they are waiting for the lock very long time. But log_lock_waits cannot detect that case.
 * Investigate why ```make -j 12 or 16 -s check-world``` suspended and fix
 * regression test to make sure that correct command tag is returned
+* Make the result scale of a numeric division configurable
 
 ### Security & Audit
 * Per-table audit
