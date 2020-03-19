@@ -49,11 +49,12 @@
 ### Security & Audit
 * Per-table audit
 
+### Refactoring
+* Drop support for non-fast promotion
+
 ### Documentation
-* The doc says WAL files start at 000000010000000000000000. But they seem to really start at 000000010000000000000001. 
 
 ### pg_bigm & ludia_funcs
-* Update pg_bigm and ludia_funcs so that they can work with newest version of PostgreSQL
 
 ### pg_cheat_funcs
 * Update pg_cheat_funcs so that it can work with newest version of PostgreSQL
@@ -75,6 +76,8 @@
 * SHOW log_min_duration_statement returns 0 when setting it to 0.5. But 2 is returned when 1.5 is set. The cause of this is that rint() is used to convert a floating point to integer.
 
 ### Done
+* Update pg_bigm and ludia_funcs so that they can work with newest version of PostgreSQL
+* The doc says WAL files start at 000000010000000000000000. But they seem to really start at 000000010000000000000001. 
 * The developer option like ignore_invalid_page_references would be useful? There may be the case where we want to ignore PANIC error "WAL contains references to invalid pages" and forcibly finish the recovery.
 * Add SYNC option into COPY command so that it can fsync the copied file
 * Even if users don't have privilege to access to the child table, users can access to it by issuing the query on its parent table. That is, query on parent table ignores the privileges on child tables.
