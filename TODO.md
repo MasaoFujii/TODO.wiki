@@ -11,7 +11,7 @@
 * hot_standby_feedback doesn't handle CONFLICT_BUFFERPIN?
 * pg_ctl promote -m fast should terminate any connections on standby immediately just before promoting the standby to master.
 * pg_ctl promote -m immediate
-** https://postgr.es/m/CAHGQGwHtvyDqKZaYWYA9zyyLEcAKiF5P0KpcpuNE_tsrGTFtQw@mail.gmail.com
+  * https://postgr.es/m/CAHGQGwHtvyDqKZaYWYA9zyyLEcAKiF5P0KpcpuNE_tsrGTFtQw@mail.gmail.com
 
 ### Performance
 * Alleviate ACCESS EXCLUSIVE lock related to NOTIFY
