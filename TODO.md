@@ -26,7 +26,6 @@
 * Monitor how much each backend consumes its own local memory, i.e., memory context.
 * Monitor the number of parallel workers that were used by CREATE INDEX (i.e., parallel index build)
   * pg_stat_activity, trace_sort, ... other?
-* Add wait event for pg_stop_backup() waiting for WAL archive. Also add the wait event for call of restore_command in the startup process.
 
 ### Client
 * Incremental backup in pg_basebackup
@@ -80,6 +79,7 @@
 * SHOW log_min_duration_statement returns 0 when setting it to 0.5. But 2 is returned when 1.5 is set. The cause of this is that rint() is used to convert a floating point to integer.
 
 ### Done
+* Add wait event for pg_stop_backup() waiting for WAL archive. Also add the wait event for call of restore_command in the startup process.
 * Update pg_bigm and ludia_funcs so that they can work with newest version of PostgreSQL
 * The doc says WAL files start at 000000010000000000000000. But they seem to really start at 000000010000000000000001. 
 * The developer option like ignore_invalid_page_references would be useful? There may be the case where we want to ignore PANIC error "WAL contains references to invalid pages" and forcibly finish the recovery.
