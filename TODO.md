@@ -48,6 +48,7 @@
 * regression test to make sure that correct command tag is returned
 * Make the result scale of a numeric division configurable
 * pg_lsn + numeric
+* pg_binary_file_write
 
 ### Security & Audit
 * Per-table audit
