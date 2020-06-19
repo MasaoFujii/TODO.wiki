@@ -61,8 +61,6 @@
 ### pg_bigm & ludia_funcs
 
 ### pg_cheat_funcs
-* Update pg_cheat_funcs so that it can work with newest version of PostgreSQL
-* Drop the support for pg_promote() and pg_lsn's min()/max() when using pg_cheat_funcs with newer PostgreSQL
 
 ### Benchmark
 * Benchmark how much CPU overhead a declative partitioning in v12 causes on simple query. That is, query accessing via parent table vs. query accessing to child table directly.
@@ -80,6 +78,8 @@
 * SHOW log_min_duration_statement returns 0 when setting it to 0.5. But 2 is returned when 1.5 is set. The cause of this is that rint() is used to convert a floating point to integer.
 
 ### Done
+* Update pg_cheat_funcs so that it can work with newest version of PostgreSQL
+* Drop the support for pg_promote() and pg_lsn's min()/max() when using pg_cheat_funcs with newer PostgreSQL
 * Add wait event for pg_stop_backup() waiting for WAL archive. Also add the wait event for call of restore_command in the startup process.
 * Update pg_bigm and ludia_funcs so that they can work with newest version of PostgreSQL
 * The doc says WAL files start at 000000010000000000000000. But they seem to really start at 000000010000000000000001. 
